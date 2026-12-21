@@ -1,0 +1,9 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\Timofei\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\Timofei\\.nuget\\packages",
+      "E:\\visual\\visual biblio\\NuGetPackages"
+    ]
+  }
+}

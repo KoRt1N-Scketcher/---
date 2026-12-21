@@ -1,0 +1,17 @@
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\bin\Debug\netcoreapp2.1\appsettings.json
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\bin\Debug\netcoreapp2.1\IceCreamShop.Api.deps.json
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\bin\Debug\netcoreapp2.1\IceCreamShop.Api.runtimeconfig.json
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\bin\Debug\netcoreapp2.1\IceCreamShop.Api.runtimeconfig.dev.json
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\bin\Debug\netcoreapp2.1\IceCreamShop.Api.dll
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\bin\Debug\netcoreapp2.1\IceCreamShop.Api.pdb
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\obj\Debug\netcoreapp2.1\IceCreamShop.Api.csproj.AssemblyReference.cache
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\obj\Debug\netcoreapp2.1\IceCreamShop.Api.GeneratedMSBuildEditorConfig.editorconfig
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\obj\Debug\netcoreapp2.1\IceCreamShop.Api.AssemblyInfoInputs.cache
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\obj\Debug\netcoreapp2.1\IceCreamShop.Api.AssemblyInfo.cs
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\obj\Debug\netcoreapp2.1\IceCreamShop.Api.csproj.CoreCompileInputs.cache
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\obj\Debug\netcoreapp2.1\IceCreamShop.Api.RazorAssemblyInfo.cache
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\obj\Debug\netcoreapp2.1\IceCreamShop.Api.RazorAssemblyInfo.cs
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\obj\Debug\netcoreapp2.1\IceCreamShop.Api.RazorTargetAssemblyInfo.cache
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\obj\Debug\netcoreapp2.1\IceCreamShop.Api.dll
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\obj\Debug\netcoreapp2.1\IceCreamShop.Api.pdb
+E:\Учеба\KP\IceCreamShop\IceCreamShop.Api\obj\Debug\netcoreapp2.1\IceCreamShop.Api.genruntimeconfig.cache
